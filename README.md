@@ -12,7 +12,7 @@
 克隆到 Qoder 用户级 skills 目录（全局所有会话可用）：
 
 ```bash
-git clone https://github.com/<你的用户名>/de-ai-doc-style ~/.qoder/skills/de-ai-doc-style
+git clone https://github.com/bubbleteapot233/de-ai-doc-style ~/.qoder/skills/de-ai-doc-style
 ```
 
 Windows（Git Bash）路径为 `C:/Users/<用户名>/.qoder/skills/de-ai-doc-style`。安装后重启会话或运行 `/skills reload`，可用 `/skills list` 确认。
